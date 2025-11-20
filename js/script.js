@@ -19,6 +19,7 @@ if(usuario==campo_usuario && clave==campo_clave){
 else{
     alert("Usuario y contraseña incorrecta")
 }
+return false;
 
 }
 
